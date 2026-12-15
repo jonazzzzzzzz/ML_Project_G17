@@ -1,21 +1,21 @@
 {
-  "model_name": "Random Forest",
-  "model_kind": "rf",
+  "model_name": "KNN",
+  "model_kind": "knn",
   "params": {
-    "n_estimators": 300,
-    "max_depth": 8,
-    "min_samples_leaf": 3
+    "n_neighbors": 41,
+    "p": 1,
+    "weights": "distance"
   },
   "selection": "RFE · 30",
   "threshold": 0.4,
-  "inner_mean_f1": 0.7490030365614165,
-  "inner_mean_auc": 0.7812276422045489,
+  "inner_mean_f1": 0.7536764989396568,
+  "inner_mean_auc": 0.7850936925316511,
   "holdout_diagnostic": {
-    "F1": 0.78839590443686,
-    "precision": 0.7107692307692308,
-    "recall": 0.8850574712643678,
-    "balanced accuracy": 0.6687423278651936,
-    "ROC-AUC": 0.8008877977408275,
+    "F1": 0.7838293093767547,
+    "precision": 0.6993987975951904,
+    "recall": 0.8914431673052363,
+    "balanced accuracy": 0.6544594477302881,
+    "ROC-AUC": 0.794717851430272,
     "colunas": 30.0
   },
   "random_state": 42,
