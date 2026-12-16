@@ -2,7 +2,7 @@
   "method": "RFE · 30",
   "selection_metric": "mean ROC-AUC on three temporal development folds",
   "selection_rule": "within one standard error of best AUC, then fewest columns",
-  "inner_auc": 0.7750467691723147,
+  "inner_auc": 0.7750480894298177,
   "inner_f1_at_0_5": 0.7120953227932834,
   "features_on_development": [
     "is_first_purchase",
