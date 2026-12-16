@@ -3,14 +3,14 @@
 ## Ordem de leitura e execução
 
 1. `NB_0.ipynb` — contexto e resumo do projeto (atualizar após a pontuação final).
-2. `NB_1_data_exploration_revised.ipynb` — exploração dos ficheiros brutos.
-3. `NB_2_preprocessing_revised.ipynb` — regras de limpeza e preparação reutilizadas nos notebooks seguintes.
-4. `NB_3_feature_selection_revised.ipynb` — seleção de variáveis com divisões temporais.
-5. `NB_4_modelling_revised.ipynb` — comparação, otimização e receita escolhida.
+2. `NB_1_data_exploration.ipynb` — exploração dos ficheiros brutos.
+3. `NB_2_preprocessing.ipynb` — regras de limpeza e preparação reutilizadas nos notebooks seguintes.
+4. `NB_3_feature_selection.ipynb` — seleção de variáveis com divisões temporais.
+5. `NB_4_modelling.ipynb` — comparação, otimização e receita escolhida.
 6. `NB_6_open_ended.ipynb` — estudo do contributo do histórico de compras.
-7. `NB_5_deployment_revised.ipynb` — ajuste final e geração do CSV de submissão.
+7. `NB_5_deployment.ipynb` — ajuste final e geração do CSV de submissão.
 
-Executar os notebooks a partir da pasta `P2/`, com as dependências de `../environment.yml` e os quatro CSVs originais em `../data/Raw/`. O NB3 executa o NB2 para reutilizar as suas definições; o NB4 executa o NB3. O NB5 executa o NB2 e lê a receita guardada pelo NB4 em `../output/phase2/nb4_model_recipe.json`.
+Executar os notebooks a partir da pasta `notebook P2/`, com as dependências de `../environment.yml` e os quatro CSVs originais em `../data/Raw/`. O NB3 executa o NB2 para reutilizar as suas definições; o NB4 executa o NB3. O NB5 executa o NB2 e lê a receita guardada pelo NB4 em `../output/phase2/nb4_model_recipe.json`.
 
 ## Avaliação e saída
 
